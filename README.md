@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi 👋, I'm Amritanjan
 
-<!--
-**amritanjan2304/amritanjan2304** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **BCA 1st Year Student** at Chandigarh University  
+💻 **Learning C Programming** from scratch  
+🚀 Aspiring **Software Developer**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📘 About Me
+I am a beginner in programming, currently focusing on building a strong foundation in **C language** and **problem-solving**.  
+I believe in learning step by step and improving through consistent practice.
+
+---
+
+## 🧠 Currently Learning
+- C Programming  
+- Programming Fundamentals  
+- Logic Building  
+
+---
+
+## 📂 Practice Repositories
+- 🧩 **C Programming Practice** – Basic programs on input/output, conditions, loops, and arrays  
+- 📐 **Mini C Programs** – Small logic-based programs for practice  
+
+---
+
+## 🎯 Goals
+- Strengthen programming fundamentals  
+- Build mini projects in C  
+- Learn Data Structures and C++ next  
+
+---
+
+## 📫 Connect With Me
+- 💼 LinkedIn: *(https://www.linkedin.com/in/amritanjan-tiwari-292102265/)*  
+
+---
+
+⭐ *This profile represents my learning journey as a student developer.*
